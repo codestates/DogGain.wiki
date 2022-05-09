@@ -1,5 +1,5 @@
 - 홈
 - 팀
-- - Worklog
+ - Worklog
 - 기획
 - 기술 레퍼런스
