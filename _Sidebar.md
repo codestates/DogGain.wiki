@@ -1,7 +1,7 @@
 * [홈](https://github.com/codestates/Dog-Gain/wiki)
 
 * 팀 
-  + Worklog
+  + [Worklog](https://github.com/codestates/Dog-Gain/wiki/Worklog)
   + [Team Rule](https://github.com/codestates/Dog-Gain/wiki/Team-Rule)
 
 * 기획
