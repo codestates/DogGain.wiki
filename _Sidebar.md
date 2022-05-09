@@ -1,5 +1,16 @@
-- 홈
-- 팀
- - Worklog
-- 기획
-- 기술 레퍼런스
+* 홈
+
+* 팀 
+  + Worklog
+
+* 기획
+  + Requirements
+  + DB schema
+  + Prototype
+  + WireFrame
+  + UI Design
+  + First App View
+  + API 
+  + FlowChart
+
+* 기술 레퍼런스
