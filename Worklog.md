@@ -2,7 +2,7 @@
 <summary>이정윤</summary>
 <div markdown="1">
 
-* Position : Back-end 
+* Position : Front-end 
 
 </div>
 </details>
@@ -20,7 +20,7 @@
 <summary>배현우</summary>
 <div markdown="1">
 
-안녕
+* Position : Back-end
 
 </div>
 </details>
@@ -29,7 +29,7 @@
 <summary>김민성</summary>
 <div markdown="1">
 
-안녕
+* Position : Back-end
 
 </div>
 </details>
