@@ -2,7 +2,7 @@
 
 * 팀 
   + Worklog
-  + Team Rule
+  + [Team Rule](https://github.com/codestates/Dog-Gain/wiki/Team-Rule)
 
 * 기획
   + Requirements
