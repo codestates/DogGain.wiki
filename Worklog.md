@@ -2,7 +2,7 @@
 <summary>이정윤</summary>
 <div markdown="1">
 
-안녕
+* Position : Back-end 
 
 </div>
 </details>
