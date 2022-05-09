@@ -1,4 +1,4 @@
-* 홈
+* [홈](https://github.com/codestates/Dog-Gain/wiki)
 
 * 팀 
   + Worklog
