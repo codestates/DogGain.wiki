@@ -5,7 +5,7 @@
   + [Team Rule](https://github.com/codestates/Dog-Gain/wiki/Team-Rule)
 
 * 기획
-  + [Requirements](https://github.com/codestates/DogGain.wiki.git)
+  + [Requirements](https://github.com/codestates/DogGain/wiki/Requirements)
   + DB schema
   + Prototype
   + WireFrame
