@@ -97,8 +97,8 @@ dev / feature-login-component
 dev / landing-page / feature-login-component
 
 # Module versions
-- npm (v6.xx.x)
-- node (v14.16.1)
+- Node v16.13.1 
+- NPM 8.1.2
 
 # 💻 Code Style
 
@@ -139,7 +139,3 @@ Prettier
 |   ├── user.js
 |   └── user.test.js
 ```
-
-## node & npm 버전 통일 
-- Node v16.13.1 
-- NPM 8.1.2
