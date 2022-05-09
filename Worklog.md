@@ -11,7 +11,7 @@
 <summary>박민혁</summary>
 <div markdown="1">
 
-안녕
+* Position : Front-end
 
 </div>
 </details>
