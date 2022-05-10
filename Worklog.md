@@ -1,35 +1,46 @@
+<h1> 어떤 일을 하였나요?  </h1>
+토글을 클릭해주세요! 
+<br>
+<br>
+<br>
 <details>
 <summary>이정윤</summary>
-<div markdown="1">
+<ul>
+<li><a href=https://github.com/lasags><img src=https://img.shields.io/badge/Github-lasags-181717?style=for-the-badge&logo=GitHub/></a></li>
+  <li>Position : Front-End</li>
+  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks, Redux, CSS</li>
 
-* Position : Front-end 
-
-</div>
+</ul>
 </details>
-
+<br>
 <details>
-<summary>박민혁</summary>
-<div markdown="1">
+<summary>박민혁</summary>
+<ul>
+<li>
+<a href=https://github.com/L9628><img src=https://img.shields.io/badge/Github-L9628-181717?style=for-the-badge&logo=GitHub/></a></li>
+  <li>Position : Front-End</li>
+  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks, Redux, Figma, CSS</li>
 
-* Position : Front-end
-
-</div>
+</ul>
 </details>
-
+<br>
 <details>
-<summary>배현우</summary>
-<div markdown="1">
-
-* Position : Back-end
-
-</div>
+<summary>배현우</summary>
+<ul>
+<li><a href=https://github.com/woobaeh><img src=https://img.shields.io/badge/Github-woobaeh-181717?style=for-the-badge&logo=GitHub/></a></li>
+  <li>Position : Back-End</li>
+  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks</li>
+</ul>
 </details>
-
+<br>
 <details>
 <summary>김민성</summary>
-<div markdown="1">
-
-* Position : Back-end
+<ul>
+  <li><a href=https://github.com/meanjeful><img src=https://img.shields.io/badge/Github-meanjeful-181717?style=for-the-badge&logo=GitHub/></a> 
+ </li>
+  <li>Position : Back-End</li>
+  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks</li>
+  </details>
 
 </div>
 </details>
