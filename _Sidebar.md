@@ -12,7 +12,7 @@
   + [UI Design](https://github.com/codestates/DogGain/wiki/UI-Design)
   + [First App View](https://github.com/codestates/DogGain/wiki/First-App-View)
   + [API](https://github.com/codestates/DogGain/wiki/API)
-  + [FlowChart](https://github.com/codestates/DogGain/wiki/FlowChart)
+
 
 * Tech
   + [Stack](https://github.com/codestates/DogGain/wiki/Stack)
