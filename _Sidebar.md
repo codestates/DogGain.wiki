@@ -10,7 +10,6 @@
   + [Prototype](https://github.com/codestates/DogGain/wiki/Prototype)
   + [WireFrame](https://github.com/codestates/DogGain/wiki/WireFrame)
   + [UI Design](https://github.com/codestates/DogGain/wiki/UI-Design)
-  + [First App View](https://github.com/codestates/DogGain/wiki/First-App-View)
   + [API](https://github.com/codestates/DogGain/wiki/API)
 
 
