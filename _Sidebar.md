@@ -17,5 +17,4 @@
   + [Stack](https://github.com/codestates/DogGain/wiki/Stack)
   + [Reference](https://github.com/codestates/DogGain/wiki/Reference#references)
 
-* Architecture
-  + [Architecture](https://github.com/codestates/DogGain/wiki/Architecture)
+* [Architecture](https://github.com/codestates/DogGain/wiki/Architecture)
