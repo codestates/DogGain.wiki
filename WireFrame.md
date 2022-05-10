@@ -1,17 +1,17 @@
 
 
 # Home
-![Ranking(After Login)](https://user-images.githubusercontent.com/69231817/167646048-22598d2e-d195-4c49-8a78-b36eb0a8ad56.png)
+<img width="835" alt="Pasted Graphic 2" src="https://user-images.githubusercontent.com/69231817/167656765-633021c8-a02e-4a0f-b994-daf4ab313d83.png">
 
 
 # Signup
-<img width="1134" alt="image" src="https://user-images.githubusercontent.com/91773514/167534058-898fbc5a-4d95-4375-bc7b-68fad9a61fea.png">
+<img width="815" alt="Logo img" src="https://user-images.githubusercontent.com/69231817/167656782-ffe2bdfa-444e-4cf5-ac74-7bd82ca1dcd5.png">
 
 # Ranking
-<img width="1160" alt="image" src="https://user-images.githubusercontent.com/91773514/167534095-5639afb7-b332-4a1d-965e-e3337c934aa5.png">
+<img width="807" alt="Logo img" src="https://user-images.githubusercontent.com/69231817/167656832-e5775ca1-e5a8-4491-827e-30a42d37e197.png">
 
 # Review[recommended]
-<img width="921" alt="image" src="https://user-images.githubusercontent.com/91773514/167534114-f12ebed3-92a0-4f41-bdd6-3f2de90c8bc3.png">
+<img width="836" alt="Logo img" src="https://user-images.githubusercontent.com/69231817/167656868-3111d099-a917-4255-83ab-eff106c2daba.png">
 
 # After_Login
 ![image](https://user-images.githubusercontent.com/69231817/167646496-95ff559f-b2d5-4055-8cbd-4a9792a7c2b9.png)
