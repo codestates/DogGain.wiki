@@ -10,7 +10,7 @@
 # Ranking
 <img width="500" alt="Logo img" src="https://user-images.githubusercontent.com/69231817/167656832-e5775ca1-e5a8-4491-827e-30a42d37e197.png">
 
-# Review[recommended]
+# Review [recommended]
 <img width="500" alt="Logo img" src="https://user-images.githubusercontent.com/69231817/167656868-3111d099-a917-4255-83ab-eff106c2daba.png">
 
 # After_Login
