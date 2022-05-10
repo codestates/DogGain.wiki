@@ -6,9 +6,9 @@
 
 * Plan
   + [Requirements](https://github.com/codestates/DogGain/wiki/Requirements)
-  + [DB schema](https://github.com/codestates/DogGain/wiki/DB-schema)
-  + [Prototype](https://github.com/codestates/DogGain/wiki/Prototype)
   + [WireFrame](https://github.com/codestates/DogGain/wiki/WireFrame)
+  + [Prototype](https://github.com/codestates/DogGain/wiki/Prototype)
+  + [DB schema](https://github.com/codestates/DogGain/wiki/DB-schema)
   + [UI Design](https://github.com/codestates/DogGain/wiki/UI-Design)
   + [API](https://github.com/codestates/DogGain/wiki/API)
 
