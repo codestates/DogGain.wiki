@@ -1,3 +1,3 @@
-https://dbdiagram.io/d/627a64567f945876b6ee102b
+[DB schema](https://dbdiagram.io/d/627de9eb7f945876b60f4810)
 
-![varchar](https://user-images.githubusercontent.com/69231817/167639857-f21c9a59-199b-4e00-a983-44e40c170585.png)
+![스크린샷 2022-05-13 오후 3 42 05](https://user-images.githubusercontent.com/96028495/168226165-3dfeb60a-d390-4d7a-9fed-4ef74d5a4202.png)
