@@ -93,9 +93,14 @@
 4. P/R을 upstream dev에 요청
 5. (업데이트가 있을 때) upstream으로부터 pull하여 최신화된 정보 동기화
 
-# 🌳 Branch - 브랜치 이름이나 각 브랜치 별 규모
-dev / feature-login-component
-dev / landing-page / feature-login-component
+## 브랜치 이름 형식
+|종류|사용패턴|특징|
+|---|---|---|
+|main|main|프로덕션 스냅샷 <br/> 가장 최신의 배포된 버전|
+|dev|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
+|feature|feature/이슈번호-이름 <br/> feature/1-branch-name|dev에 병합|
+|hotfix|hotfix/이슈번호 <br/> hotfix/#911|메인에 병합|
+
 
 # Module versions
 - Node v16.13.1 
@@ -117,26 +122,15 @@ Prettier
 ```
 
 # 📂 File Structure
+  
+ MVC 패턴을 사용
 
-## Bad
 ```zsh
-.
+
 ├── controllers
-|   ├── product.js
+|   ├── deal.js
 |   └── user.js
 ├── models
-|   ├── product.js
+|   ├── deal.js
 |   └── user.js
-```
-## Good
-```zsh
-.
-├── product
-|   ├── index.js
-|   ├── product.js
-|   └── product.test.js
-├── user
-|   ├── index.js
-|   ├── user.js
-|   └── user.test.js
 ```
