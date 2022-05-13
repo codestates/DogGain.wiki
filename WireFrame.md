@@ -16,4 +16,4 @@
 <img width="500" alt="Logo img" src="https://user-images.githubusercontent.com/96028495/168239385-709dab09-bfca-475d-9f2a-b87506e60990.png">
 
 # EditProfile
-<img width="500" alt="Logo img" src="https://user-images.githubusercontent.com/96028495/168239481-61a07df5-a6e3-4d1a-94f0-0cb1aa801fb2.png">
+<img width="500" alt="Logo img" src="https://user-images.githubusercontent.com/96028495/168246170-b06bf308-aad4-4b13-8fee-9e6e5b2b8f7f.png">
