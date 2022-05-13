@@ -1,4 +1,4 @@
-https://www.figma.com/file/JqecS3EzQPtDtlvDWsB3rt/DogGain-wireframe?node-id=0%3A1
+[WireFrame](https://www.figma.com/file/JqecS3EzQPtDtlvDWsB3rt/DogGain-wireframe?node-id=0%3A1)
 
 # Home
 <img width="500" alt="Pasted Graphic 2" src="https://user-images.githubusercontent.com/69231817/167656765-633021c8-a02e-4a0f-b994-daf4ab313d83.png">
