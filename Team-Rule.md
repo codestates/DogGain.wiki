@@ -6,7 +6,9 @@
 
 > 💡 Code convention : prettier 사용   
 
-> 💡 Task allocation : 알아서 잘 딱 센스있게  
+> 💡 Task allocation : 알아서 잘 딱 센스있게
+
+> 💡 Issue template : 유형별로 작성된 template에 맞게 알아서 잘 딱 센스있게
 
 ## project schedule(dev)
 
