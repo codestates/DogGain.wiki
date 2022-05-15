@@ -106,7 +106,7 @@
 
 # Module versions
 - Node v16.15.0
-- NPM 8.1.2
+- NPM 8.5.5
 
 # 💻 Code Style
 
