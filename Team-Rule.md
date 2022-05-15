@@ -46,6 +46,7 @@
 ```
 [Client / Server] / #15(issue number) / Type: Content
 ```
+- PR 템플릿에 맞춰서 작성
 
 ### 🔎 Commit Message Rule
   - 동명사X 관사X 명사O
