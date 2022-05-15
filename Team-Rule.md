@@ -1,16 +1,16 @@
-# ⏰👮🏻‍♂️Team Rules
+# ⏰ Team Rules
 
-> 💡 Commit message : git add .  ⇒  git add 파일명 , 커밋메세지 세분화  
+> 📌 Commit message : git add .  ⇒  git add 파일명 , 커밋메세지 세분화  
 
-> 💡 Branch name : 슬래시 사용   
+> 📌 Branch name : 슬래시 사용   
 
-> 💡 Code convention : prettier 사용   
+> 📌 Code convention : prettier 사용   
 
-> 💡 Task allocation : 알아서 잘 딱 센스있게
+> 📌 Task allocation : 알아서 잘 딱 센스있게
 
-> 💡 Issue template : 유형별로 작성된 template에 맞게 알아서 잘 딱 센스있게
+> 📌 Issue template : 유형별로 작성된 template에 맞게 알아서 잘 딱 센스있게
 
-## project schedule(dev)
+## Project Schedule(dev)
 
 |시간|일정 내용|세부|
 |------|---|---|
@@ -27,27 +27,26 @@
 💡 Issue Sharing Guide 
 - 틀릴 권리를 존중하고 자유롭게 팀원들과 의견, 생각 나누기
 - 질문이 있거나 도움이 필요한 경우 망설이지는 않지만 생각을 충분히 한 후 질문하기
-- 답변은 최선을 다하여 해주기
+- 쿠션어 사용하기
+- 답변에 최선을 다하여 해주기
 
-## 🤝 Git
+## 📖 Git
 
-### ❗️ Git Rule
-* feature 브랜치(branch)에서 작업
-* `develop`에서 브랜치 생성
-* `develop`과 `master`에 직접 푸시 X /  풀 리퀘스트 O
-* Pull Request 생성 전 리베이스하는 동안 잠재적인 충돌 제거
-* 병합 후, 로컬과 원격에 있는 feature 브랜치 삭제
-* feature 브랜치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull Request
+### 🔎 Git Rule
+* `dev` 브랜치에서 'feature' 브랜치(branch) 생성
+* 'feature' 브랜치에서 작업
+* `dev`와 `main`에 직접 푸시 X /  풀 리퀘스트(Pull Request) O
+* Pull Request 생성 전 잠재적인 충돌(conflict) 제거
+* 병합(merge) 후, 로컬과 원격에 있는 feature 브랜치 삭제
 * `.gitignore` 사용
-* `develop`과 `master` 브랜치 보호
+* `dev`과 `main` 브랜치 보호
 
-### ☑️ Commit
-💡 Commit Message Rule
+### 🔎 Commit Message Rule
   - 동명사X 관사X 명사O
   - 부정문 Don't 사용
   - 줄 바꿈을 통해서 제목과 본문을 구분
   - 제목에 대문자를 사용
-  - 제목을 마침표 사용 X
+  - 제목에 마침표 사용 X
   - 제목에 명령법(imperative mood) 사용
   - 오타 수정 = `Fix typo`
 
@@ -83,9 +82,9 @@
 ### 👤Leader
 
 1. 초기 레포지토리를 받아 local에 클론
-2. master 브랜치에서 초기 세팅
+2. main 브랜치에서 초기 세팅
 3. 그대로 dev 브랜치 생성
-4. dev에 푸시 후 master에 merge
+4. dev에 푸시 후 main에 merge
 
 ### 👥 Member
 
