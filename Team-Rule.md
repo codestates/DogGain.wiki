@@ -41,6 +41,12 @@
 * `.gitignore` 사용
 * `dev`과 `main` 브랜치 보호
 
+### 🔎 PR(Pull Request) Rule
+- PR 제목
+```
+[Client / Server] / #15(issue number) / Type: Content
+```
+
 ### 🔎 Commit Message Rule
   - 동명사X 관사X 명사O
   - 부정문 Don't 사용
