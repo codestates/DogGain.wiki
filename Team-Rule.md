@@ -17,9 +17,9 @@
 |09:00|standup|전 날 추가 작업한 부분 merge & pull, 그 날 할 일 공유|
 |09:30|develop||
 |12:00|lunch||
-|13:30|meeting|오전 이슈 확인, 팔로업|
+|13:30|meeting|오전 이슈 확인, 진행사항 확인|
 |14:00|develop||
-|17:30|devlog|각자 issue card 작성|
+|17:30|devlog|개인적으로 필요한 issue card 작성|
 |18:00|code review|devlog 기반 공유|
 |18:30|dinner||
 |20:00|develop||
