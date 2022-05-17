@@ -1,3 +1,3 @@
-[DB schema](https://dbdiagram.io/d/627de9eb7f945876b60f4810)
+[DB schema](https://dbdiagram.io/d/628382477f945876b6339682)
 
-![스크린샷 2022-05-13 오후 3 42 05](https://user-images.githubusercontent.com/96028495/168226165-3dfeb60a-d390-4d7a-9fed-4ef74d5a4202.png)
+<img width="840" alt="image" src="https://user-images.githubusercontent.com/91773514/168798046-38bc4b55-db23-4e11-9c25-6f5538339d71.png">
