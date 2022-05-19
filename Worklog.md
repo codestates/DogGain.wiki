@@ -8,7 +8,7 @@
 <ul>
 <li><a href=https://github.com/lasags><img src=https://img.shields.io/badge/Github-lasags-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position : Front-End</li>
-  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks, Redux, CSS</li>
+  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks, Axios, CSS</li>
 
 </ul>
 </details>
@@ -19,7 +19,7 @@
 <li>
 <a href=https://github.com/L9628><img src=https://img.shields.io/badge/Github-L9628-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position : Front-End</li>
-  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks, Redux, Figma, CSS</li>
+  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks, Axios, Figma, CSS</li>
 
 </ul>
 </details>
