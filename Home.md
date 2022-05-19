@@ -1,6 +1,6 @@
 ## Project
 
-**배포링크 추가 예정입니다**
+[DogGain](http://bucket-doggain.s3-website.ap-northeast-2.amazonaws.com)
 
 ## LOGO
 ![image](https://user-images.githubusercontent.com/69231817/169180849-5436397b-8401-4f04-80e7-4c70fd9347d4.png)
