@@ -3,7 +3,7 @@
 **배포링크 추가 예정입니다**
 
 ## LOGO
-<img src = .github/Logo.png width="250" height="250"/>
+![image](https://user-images.githubusercontent.com/69231817/169180849-5436397b-8401-4f04-80e7-4c70fd9347d4.png)
 
 ## About
 
