@@ -2,7 +2,7 @@
 <img width="550" alt="image" src="https://user-images.githubusercontent.com/69231817/169189887-16d6840a-fe6e-4608-95d8-8808dc305060.png">
 
 ## Pagenation
-![crawling](https://user-images.githubusercontent.com/69231817/169219262-88863e4a-2668-4e6a-972b-ebf7ec4b1e20.gif)
+![pagination111](https://user-images.githubusercontent.com/69231817/169220882-57810bc6-9c6a-4bc1-b7c0-a4a1a1dbb52e.gif)
 
 ## Crawling
 ![image](https://user-images.githubusercontent.com/69231817/169212695-4ac046ba-6867-403d-85b1-d46a1df9cf59.png)
