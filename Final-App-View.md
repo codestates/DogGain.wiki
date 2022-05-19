@@ -23,4 +23,4 @@
 ![image](https://user-images.githubusercontent.com/69231817/169212579-88cea0be-8b56-4886-9e3f-140714baa354.png)
 
 ## 이용규칙
-![image](https://user-images.githubusercontent.com/69231817/169221171-2eb17145-9dd2-457c-a044-9716a4453a68.png)
+![image](https://user-images.githubusercontent.com/69231817/169221330-3d682b3b-f13f-46a8-9163-303105bd7bb2.png)
