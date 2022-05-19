@@ -3,7 +3,7 @@
 - Javascript
 - CSS
 - React
-- Redux
+- Axios
 
 # BackEnd
 - Cheerio
