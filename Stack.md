@@ -1,9 +1,10 @@
 # FrontEnd
-- HTML 
 - Javascript
-- CSS
 - React
 - Axios
+- HTML 
+- CSS
+
 
 # BackEnd
 - Cheerio
