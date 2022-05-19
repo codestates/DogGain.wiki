@@ -8,7 +8,7 @@
   + [Requirements](https://github.com/codestates/DogGain/wiki/Requirements)
   + [WireFrame](https://github.com/codestates/DogGain/wiki/WireFrame)
   + [Prototype](https://github.com/codestates/DogGain/wiki/Prototype)
-  + [UI Design](https://github.com/codestates/DogGain/wiki/UI-Design)
+  + [Final-App-View](https://github.com/codestates/DogGain/wiki/Final-App-View)
   + [DB schema](https://github.com/codestates/DogGain/wiki/DB-schema)
   + [API](https://github.com/codestates/DogGain/wiki/API)
 
