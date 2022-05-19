@@ -7,9 +7,9 @@
 * Plan
   + [Requirements](https://github.com/codestates/DogGain/wiki/Requirements)
   + [WireFrame](https://github.com/codestates/DogGain/wiki/WireFrame)
-  + [Final-App-View](https://github.com/codestates/DogGain/wiki/Final-App-View)
   + [DB schema](https://github.com/codestates/DogGain/wiki/DB-schema)
   + [API](https://github.com/codestates/DogGain/wiki/API)
+  + [Final-App-View](https://github.com/codestates/DogGain/wiki/Final-App-View)
 
 
 * Tech
