@@ -11,7 +11,6 @@
   + [API](https://github.com/codestates/DogGain/wiki/API)
   + [Final-App-View](https://github.com/codestates/DogGain/wiki/Final-App-View)
 
-
 * Tech
   + [Stack](https://github.com/codestates/DogGain/wiki/Stack)
   + [Reference](https://github.com/codestates/DogGain/wiki/Reference#references)
