@@ -8,7 +8,7 @@
 <ul>
 <li><a href=https://github.com/lasags><img src=https://img.shields.io/badge/Github-lasags-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position : Front-End</li>
-  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks, Axios, CSS</li>
+  <li>Stack : JavaScript, React, React-Hooks, Axios </li>
 
 </ul>
 </details>
