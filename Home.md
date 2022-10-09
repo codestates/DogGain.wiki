@@ -1,6 +1,6 @@
 ## Project
 
-[DogGain](http://bucket-doggain.s3-website.ap-northeast-2.amazonaws.com)
+[DogGain](http://bucket-doggain.s3-website.ap-northeast-2.amazonaws.com) (현재 서버를 가동하고 있지 않습니다)
 
 ## LOGO
 ![image](https://user-images.githubusercontent.com/69231817/169180849-5436397b-8401-4f04-80e7-4c70fd9347d4.png)
